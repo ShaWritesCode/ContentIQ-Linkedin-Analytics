@@ -1,0 +1,13 @@
+.env
+raw_data/
+Raw_Data/
+cleaned_data/
+Cleaned_Data/
+*.csv
+*.xlsx
+*.pbix
+*.twbx
+*.hyper
+.ipynb_checkpoints/
+contentiq_cleaning.ipynb
+__pycache__/

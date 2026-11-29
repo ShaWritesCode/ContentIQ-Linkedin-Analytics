@@ -1,0 +1,8 @@
+pandas
+matplotlib
+seaborn
+notebook
+# used locally for scoring and the AI step
+vaderSentiment
+google-genai
+python-dotenv
